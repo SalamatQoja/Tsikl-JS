@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="script.js">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        input{
+            width: 150px;
+            height: 30px;
+            display: flex;
+            flex-direction: column;
+            border: 2px solid red;
+            border-radius: 5px; 
+        }
+        .js6{
+            width: 100px;
+            height: 40px;
+            display: inline;
+            border: none;
+            background-color: rgb(158, 237, 237);
+        }
+
+    </style>
+
+    <form>
+    1st Number: <input  type="text" id="firstNumber"/><br>
+    2nd Number: <input type="text" id="secondNumber"/><br>
+    <input class="js6" type="button" onClick="multiplyBy()" value="Multiply"/>
+    <input class="js6" type="button" onClick="divideBy()" value="Divide"/>
+    </form>
+    <p>The result is : <br>
+        <span id="result"></span>
+    </p>
+    <script src="script6.js"></script>
+</body>
+</html>
